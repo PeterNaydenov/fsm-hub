@@ -2,6 +2,11 @@
 
 
 
+### 3.1.1 (2026-12-22)
+- [x] Dependency update. @peter.naydenov/fsm - v.6.1.1;
+- [x] Dependency update. Ask-for-promise - v.3.2.2;
+
+
 ### 3.1.0 ( 2026-10-20)
 - [x] Dependency update. @peter.naydenov/fsm - v.6.1.0;
 
